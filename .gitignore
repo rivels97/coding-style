@@ -4,3 +4,6 @@ app.exe
 check_const
 check_compare
 .vs/
+html/
+docs/
+latex/
